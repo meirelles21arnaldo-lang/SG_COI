@@ -1,9 +1,3 @@
-Dados de EXEMPLO: trocar pelos valores reais das ITs.
-Pontuação: 60% acertos + 20% sequência da IT + 20% tempo (meta 10 min),
-menos 2 pontos por erro (4 pontos por erro de segurança). Aprovado com 70 ou mais.
-Padrão das telas: seleção com 12 itens e 5 corretos; escolha única com 4 opções;
-sequências com 5 passos. A última estação (corte ou prensagem) roda sozinha.
-
 ==================================================
 LASER INDUSTRIAL: FLANGE (Pedido nº 07: 10x FLG-203)
 ==================================================
@@ -11,13 +5,13 @@ LASER INDUSTRIAL: FLANGE (Pedido nº 07: 10x FLG-203)
 ESTAÇÃO 1 - SEGURANÇA
 
 1. EPIs (marcar 5):
-   - Óculos para laser 1064 nm (OD 5+)
+   - Óculos de proteção
    - Luva de raspa
    - Botina com biqueira
    - Protetor auricular tipo plug
    - Jaleco
-   NÃO marcar: óculos 532 nm, óculos CO2 10600 nm, óculos de solda, luva nitrílica,
-   tênis antiderrapante, capacete, avental de PVC.
+   NÃO marcar: luva nitrílica, tênis antiderrapante, capacete, avental de PVC,
+   relógio e pulseira, boné de pano, chinelo.
 
 2. EPCs (marcar 5):
    - Cabine enclausurada com visor para 1064 nm
@@ -25,11 +19,11 @@ ESTAÇÃO 1 - SEGURANÇA
    - Botão de parada de emergência
    - Sistema de exaustão de fumos
    - Sinalização e faixa de risco no piso
-   NÃO marcar (são EPIs ou outros): óculos para laser, luva de raspa, protetor auricular,
+   NÃO marcar (são EPIs ou outros): óculos de proteção, luva de raspa, protetor auricular,
    botina, jaleco, máscara PFF2, capacete.
 
 3. Inspeção (marcar 5 irregulares):
-   - Extintor de água ao lado da máquina
+   - Extintor de incêndio vencido ao lado da máquina
    - Lente de proteção do cabeçote com marcas de queimado
    - Cilindro de O2 sem corrente de fixação
    - Luz de aviso de laser ligado queimada
@@ -99,13 +93,13 @@ PRENSA INDUSTRIAL: SUPORTE (Pedido nº 12: 10x SUP-120)
 ESTAÇÃO 1 - SEGURANÇA
 
 1. EPIs (marcar 5):
-   - Óculos de segurança com proteção lateral
+   - Óculos de proteção
    - Luva de raspa de punho curto
    - Botina com biqueira de aço
    - Protetor auricular tipo concha
    - Jaleco
-   NÃO marcar: óculos sem proteção lateral, óculos de solda, luva de tecido de punho
-   longo, sapato de couro sem biqueira, capacete, relógio e pulseira, avental de PVC.
+   NÃO marcar: luva de tecido de punho longo, sapato de couro sem biqueira, capacete,
+   avental de PVC, relógio e pulseira, boné de pano, chinelo.
 
 2. EPCs (marcar 5):
    - Cortina de luz
@@ -113,8 +107,8 @@ ESTAÇÃO 1 - SEGURANÇA
    - Protetor fixo do volante
    - Botão de parada de emergência
    - Sinalização e faixa de risco no piso
-   NÃO marcar (são EPIs ou outros): óculos, luva de raspa, protetor auricular, botina,
-   jaleco, capacete, avental de PVC.
+   NÃO marcar (são EPIs ou outros): óculos de proteção, luva de raspa, protetor auricular,
+   botina, jaleco, capacete, avental de PVC.
 
 3. Inspeção (marcar 5 irregulares):
    - Protetor do volante instalado com apenas 2 dos 4 parafusos
