@@ -1,37 +1,14 @@
-Simulador de treinamento para operadores industriais, em formato de jogo web point-and-click, cada estação do posto de trabalho é uma tela.
+SG_COI - NOTAS DA VERSÃO 1.3
 
-Projeto Integrador para a Indústria Santa Clara. O jogo reproduz as etapas de uma operação real com base nas Instruções de Trabalho (ITs), avalia o operador pelo desempenho e registra a evolução.
+Mudança de cores
 
-Máquinas
+CORREÇÕES
 
-- Laser industrial: corte de flange
-- Prensa industrial: conformação de suporte
+Ranking vazio no painel do gestor
+  - Sem o banco de dados ligado (modo teste), os resultados ficam guardados só no navegador de cada computador. O gestor só enxerga os treinos feitos no mesmo computador e no mesmo navegador. Quem treina em outro computador não aparece.
+  - O painel agora avisa isso quando está no modo teste: "Modo teste: este painel mostra só os resultados guardados neste computador..."
+  - Com o banco ligado, o gestor vê os resultados de todos os funcionários, em qualquer computador.
 
-Como funciona
-
-O operador entra com a matrícula, escolhe a máquina e passa por 5 estações. A IT da peça do pedido fica sempre visível ao lado da tela.
-
-1. Segurança | EPIs, inspeção da área, bloqueio de energia (LOTO) | idem |
-2. Máquina | chapa, bico e gás | chapa, matriz e lubrificante |
-3. Sequência | programa de corte | montagem da matriz e partida |
-4. Ajuste | pressão do gás, foco, altura do bico | força, altura de fechamento, golpes por minuto |
-5. Execução | corte (animação automática) | prensagem (animação automática) |
-
-- As estações 2 a 5 só abrem depois da Segurança.
-- Cada erro gera feedback imediato, sem revelar a resposta.
-- Nota de 0 a 100: 60% taxa de acertos, 20% aderência à sequência da IT e 20% tempo, menos descontos por erro (maiores nos erros de segurança). Aprovado com 70 ou mais.
-- Cada sessão registra nota, tempo e erros por estação (segurança, máquina, código e ajuste).
-- Sessões de cerca de 5 a 15 minutos, com interface visual e controles simples.
-
- Como rodar
-
-Abra o `treinamento_laser.html` no navegador. Não precisa instalar nada.
-
-Nesse modo (teste), qualquer matrícula é aceita e os resultados ficam guardados só no navegador.
-
-
- Limitações da versão 1.0
-
-- O conteúdo (peças, parâmetros, EPIs e procedimentos) é fictício. Precisa ser trocado pelos dados reais das ITs da empresa.
-- Não há painel de acompanhamento para o líder. Os dados ficam no banco quando a integração está ativa.
-- Cada máquina tem um único treinamento.
+Mensagens do painel
+  - Quando não há treino registrado, o painel diz "Ainda não há nenhum treino registrado." (antes dizia que nenhum resultado bateu com os filtros).
+  - Quando o painel não consegue carregar, a mensagem agora mostra o motivo, como "erro 401" (sessão expirada), "erro 403" (matrícula sem cargo de gestor) ou "sem conexão com o servidor".
