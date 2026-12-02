@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Laser Training</title>
+<title>SG_COI</title>
 <style>
-:root{--ink:#003049;--steel:#003049;--sun:#669BBC;--red:#C1121F;--ok:#669BBC;--paper:#FDF0D5;--sky:#780000}
+:root{--ink:#1e2a38;--steel:#2b4a6f;--sun:#ffc933;--red:#e4412f;--ok:#2e9e5b;--paper:#fff8e5;--sky:#9fd4ee}
 *{box-sizing:border-box}
 body{margin:0;font-family:"Arial Rounded MT Bold","Trebuchet MS",Verdana,sans-serif;background:var(--sky);color:var(--ink);min-height:100vh}
 button{font:inherit;cursor:pointer;color:inherit}
@@ -13,35 +13,35 @@ button:focus-visible,input:focus-visible{outline:4px solid var(--ink);outline-of
 .wrap{max-width:1180px;margin:0 auto;padding:12px}
 .card{background:var(--paper);border:4px solid var(--ink);border-radius:22px;padding:16px;box-shadow:0 6px 0 var(--ink);margin-bottom:14px}
 h1,h2{font-family:"Bebas Neue",Impact,"Arial Narrow",sans-serif;font-weight:normal;letter-spacing:.5px}h1{font-size:2.4rem;margin:0 0 6px}h2{font-size:1.7rem;margin:0 0 6px}p{margin:6px 0;line-height:1.4}
-.btn{background:var(--red);color:var(--paper);border:4px solid var(--ink);border-radius:16px;padding:12px 20px;font-size:1.1rem;box-shadow:0 5px 0 var(--ink);transition:transform .08s}
+.btn{background:var(--sun);color:var(--ink);border:4px solid var(--ink);border-radius:16px;padding:12px 20px;font-size:1.1rem;box-shadow:0 5px 0 var(--ink);transition:transform .08s}
 .btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--ink)}
-.btn:disabled{background:var(--sun);color:var(--ink);opacity:.55;cursor:not-allowed}
-.btn.alt{background:#FDF0D5}
-input{font:inherit;padding:10px;border:3px solid var(--ink);border-radius:12px;width:100%;margin:4px 0 10px}
+.btn:disabled{background:#cfcfcf;color:#777;cursor:not-allowed}
+.btn.alt{background:#fff;color:#000}.btn.sel{background:var(--sun);color:#000}
+input,select{font:inherit;background:#fff;padding:10px;border:3px solid var(--ink);border-radius:12px;width:100%;margin:4px 0 10px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
-#mq [data-p]{outline:none}#mq [data-p]:hover,#mq [data-p]:focus,#mq [data-p].on{filter:drop-shadow(0 0 5px #669BBC)}
-.hmi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;background:#003049;border:4px solid var(--ink);border-radius:12px;padding:10px;margin:12px 0;color:#FDF0D5;font-family:"Courier New",monospace}.hmi b{display:block;font-size:.8rem;color:#669BBC}.hmi .v{font-size:1.15rem}.hmi button{background:#003049;color:#FDF0D5;border:2px solid #FDF0D5;border-radius:8px;padding:2px 12px;font-family:inherit;font-size:1.1rem}
-.ped{background:#669BBC}.ped .ph{font-weight:bold;letter-spacing:1px;border-bottom:3px dashed var(--steel);padding-bottom:6px;margin-bottom:8px}.who{display:flex;align-items:center;gap:10px}.who span{font-size:2.6rem}.bub{background:#FDF0D5;border:3px solid var(--ink);border-radius:16px;padding:8px 12px;font-size:1.05rem}
-.ticket{background:#FDF0D5;border:3px dashed var(--steel);border-radius:10px;padding:8px 12px;font-size:.95rem}
+#mq [data-p]{outline:none}#mq [data-p]:hover,#mq [data-p]:focus,#mq [data-p].on{filter:drop-shadow(0 0 5px #ffc933)}
+.hmi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;background:#10181f;border:4px solid var(--ink);border-radius:12px;padding:10px;margin:12px 0;color:#7CFC9A;font-family:"Courier New",monospace}.hmi b{display:block;font-size:.8rem;color:#9fd4ee}.hmi .v{font-size:1.15rem}.hmi button{background:#1e2a38;color:#7CFC9A;border:2px solid #7CFC9A;border-radius:8px;padding:2px 12px;font-family:inherit;font-size:1.1rem}
+.ped{background:#fff3c4}.ped .ph{font-weight:bold;letter-spacing:1px;border-bottom:3px dashed var(--steel);padding-bottom:6px;margin-bottom:8px}.who{display:flex;align-items:center;gap:10px}.who span{font-size:2.6rem}.bub{background:#fff;border:3px solid var(--ink);border-radius:16px;padding:8px 12px;font-size:1.05rem}
+.ticket{background:#fff;border:3px dashed var(--steel);border-radius:10px;padding:8px 12px;font-size:.95rem}
 .nav{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:14px}
-.st{background:var(--steel);color:#FDF0D5;border:4px solid var(--ink);border-radius:16px;padding:8px 2px;text-align:center;box-shadow:0 5px 0 var(--ink);font-size:.85rem}
+.st{background:var(--steel);color:#fff;border:4px solid var(--ink);border-radius:16px;padding:8px 2px;text-align:center;box-shadow:0 5px 0 var(--ink);font-size:.85rem}
 .st b{display:block;font-size:1.8rem}
-.st.on{background:var(--red);color:var(--paper)}.st.ok{background:var(--ok);color:var(--ink)}.st.lock{background:var(--steel);opacity:.45}
+.st.on{background:var(--sun);color:var(--ink)}.st.ok{background:var(--ok)}.st.lock{background:#8a95a1;opacity:.7}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
-.it{background:#FDF0D5;border:4px solid var(--ink);border-radius:16px;padding:10px;text-align:center;font-size:.95rem;min-height:110px}
+.it{background:#fff;border:4px solid var(--ink);border-radius:16px;padding:10px;text-align:center;font-size:.95rem;min-height:110px}
 .it i{display:block;font-style:normal;font-size:2.4rem}
 .lay{display:grid;grid-template-columns:1fr;gap:14px}.itp{align-self:start}.itp table{font-size:.78rem}.hl td{background:var(--sun);font-weight:bold}
 @media (min-width:900px){.lay{grid-template-columns:1fr 440px}.itp{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}}
 .itp table{table-layout:fixed;font-size:.74rem}.itp td,.itp th{padding:3px;word-break:break-word}
 .ck{list-style:none;padding:0;columns:2;margin:6px 0}.ck li{margin:4px 0;break-inside:avoid}
 @media print{body{background:#fff}.btn,.toast{display:none}}
-.cell{display:flex;flex-direction:column;gap:6px}.cell .it{flex:1}.dtb{font-size:.85rem;background:#FDF0D5;border:3px solid var(--ink);border-radius:10px;padding:4px}.dtx{background:#FDF0D5;border:3px dashed var(--steel);border-radius:10px;padding:6px;font-size:.85rem}
-.it.sel{background:var(--sun)}.it.done{background:#669BBC;opacity:.8}
-.it .n{display:inline-block;background:var(--ink);color:#FDF0D5;border-radius:50%;width:26px;height:26px;line-height:26px;margin-top:4px}
+.cell{display:flex;flex-direction:column;gap:6px}.cell .it{flex:1}.dtb{font-size:.85rem;background:#fff;border:3px solid var(--ink);border-radius:10px;padding:4px}.dtx{background:#fff;border:3px dashed var(--steel);border-radius:10px;padding:6px;font-size:.85rem}
+.it.sel{background:var(--sun)}.it.done{background:#bfe8cf;opacity:.8}
+.it .n{display:inline-block;background:var(--ink);color:#fff;border-radius:50%;width:26px;height:26px;line-height:26px;margin-top:4px}
 .sl{margin:14px 0}.sl label{display:flex;justify-content:space-between;font-size:1.05rem}
 .sl input[type=range]{padding:0;border:0;height:34px}
 .toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);max-width:92vw;padding:12px 18px;border:4px solid var(--ink);border-radius:16px;font-size:1.05rem;box-shadow:0 5px 0 var(--ink);z-index:9}
-.toast.g{background:#669BBC;color:#003049}.toast.b{background:#C1121F;color:#FDF0D5}
+.toast.g{background:#bfe8cf}.toast.b{background:#ffb4a8}
 table{border-collapse:collapse;width:100%;font-size:.85rem}td,th{border:2px solid var(--ink);padding:4px 6px;text-align:left}
 .scroll{overflow-x:auto}
 .big{font-size:3rem;margin:0}
@@ -62,13 +62,13 @@ const IT1=[["FLG-201","SAE 1020","2,0","O₂","1,2","0,8","-1,0","1,0"],["FLG-20
 function mk1(){const W="Passo fora de ordem. Revise o procedimento.";return[
  [ // 0 Segurança
   {t:"multi",h:"1. Vista os EPIs",p:"Selecione todos os EPIs exigidos para operar este laser.",it:[
-   ["🥽","Óculos para laser 1064 nm (OD 5+)",1],["🥽","Óculos para laser 532 nm (OD 5+)",0],["🥽","Óculos para laser CO₂ 10600 nm",0],["🕶️","Óculos de solda (filtro escuro)",0],["🧤","Luva de raspa",1],["🧤","Luva nitrílica",0],["🥾","Botina com biqueira",1],["👟","Tênis antiderrapante",0],["🎧","Protetor auricular tipo plug",1],["👷","Capacete",0],["🧥","Avental de PVC",0],["🥼","Jaleco",1]],
+   ["🥽","Óculos de proteção",1],["🧤","Luva de raspa",1],["🧤","Luva nitrílica",0],["🥾","Botina com biqueira",1],["👟","Tênis antiderrapante",0],["🎧","Protetor auricular tipo plug",1],["👷","Capacete",0],["🥼","Jaleco",1],["🧥","Avental de PVC",0],["⌚","Relógio e pulseira",0],["🧢","Boné de pano",0],["🩴","Chinelo",0]],
    w:"Há EPIs errados ou faltando. Revise."},
   {t:"multi",h:"2. Identifique os EPCs",p:"Selecione o que é proteção coletiva (EPC) deste posto. EPI não vale.",it:[
-   ["🪟","Cabine enclausurada com visor para 1064 nm",1],["🥽","Óculos para laser 1064 nm",0],["🚪","Intertravamento da porta da cabine",1],["🧤","Luva de raspa",0],["🛑","Botão de parada de emergência",1],["🎧","Protetor auricular tipo plug",0],["💨","Sistema de exaustão de fumos",1],["🥾","Botina com biqueira",0],["🟨","Sinalização e faixa de risco no piso",1],["🥼","Jaleco",0],["😷","Máscara PFF2",0],["👷","Capacete",0]],
+   ["🪟","Cabine enclausurada com visor para 1064 nm",1],["🥽","Óculos de proteção",0],["🚪","Intertravamento da porta da cabine",1],["🧤","Luva de raspa",0],["🛑","Botão de parada de emergência",1],["🎧","Protetor auricular tipo plug",0],["💨","Sistema de exaustão de fumos",1],["🥾","Botina com biqueira",0],["🟨","Sinalização e faixa de risco no piso",1],["🥼","Jaleco",0],["😷","Máscara PFF2",0],["👷","Capacete",0]],
    w:"Há itens errados ou faltando. EPC protege todos; EPI protege só quem usa."},
   {t:"multi",h:"3. Inspecione a área",p:"Você chegou ao posto. Marque tudo o que impede iniciar a operação.",it:[
-   ["🧯","Extintor de água ao lado da máquina",1],["🛑","Botão de emergência livre e testado",0],["🔬","Lente de proteção do cabeçote com marcas de queimado",1],["🚪","Intertravamento da porta testado no turno",0],["🟦","Cilindro de O₂ sem corrente de fixação",1],["🧱","Mesa de corte limpa, sem escória",0],["💡","Luz de aviso de laser ligado queimada",1],["🟨","Faixa de risco no piso visível",0],["💨","Filtro da exaustão saturado com alarme ativo",1],["🪟","Visor da cabine com filtro para 1064 nm",0],["🔹","Bico do cabeçote limpo e centralizado",0],["🚪","Porta da cabine fechada e travada",0]],
+   ["🧯","Extintor de incêndio vencido ao lado da máquina",1],["🛑","Botão de emergência livre e testado",0],["🔬","Lente de proteção do cabeçote com marcas de queimado",1],["🚪","Intertravamento da porta testado no turno",0],["🟦","Cilindro de O₂ sem corrente de fixação",1],["🧱","Mesa de corte limpa, sem escória",0],["💡","Luz de aviso de laser ligado queimada",1],["🟨","Faixa de risco no piso visível",0],["💨","Filtro da exaustão saturado com alarme ativo",1],["🪟","Visor da cabine com filtro para 1064 nm",0],["🔹","Bico do cabeçote limpo e centralizado",0],["🚪","Porta da cabine fechada e travada",0]],
    w:"A inspeção está incorreta. Revise."},
   {t:"seq",h:"4. Bloqueio de energia (troca de bico)",p:"Toque nos passos na ordem correta.",it:[
    ["⏻","Desligar a máquina no painel",0],["💨","Despressurizar a linha de gás",1],["🧪","Testar ausência de energia",2],["🏷️","Etiquetar com nome e data",3],["🔒","Bloquear a chave geral com cadeado",4]],w:W}],
@@ -100,43 +100,43 @@ function itHTML(){const L=LV[S.lv],t=L.it,d=L.ped;return `<aside class="itp"><di
 const posY=r=>r.y0+(r.cur-r.min)/(r.max-r.min)*(r.y1-r.y0);
 const fv=r=>String(r.st<1?r.cur.toFixed(1):r.cur).replace(".",",")+" "+r.u;
 const G=(i,r,c,x)=>`<g data-p="${i}" tabindex="0" role="slider" aria-label="${r.k}" aria-valuemin="${r.min}" aria-valuemax="${r.max}" aria-valuenow="${r.cur}" style="cursor:${c}">${x}</g>`;
-const bub=(x,y,t)=>{const w=t.length*6.4+16;x=Math.max(w/2+4,Math.min(516-w/2,x));return `<g pointer-events="none"><rect x="${x-w/2}" y="${y-20}" width="${w}" height="22" rx="8" fill="#FDF0D5" stroke="#003049" stroke-width="2"/><text x="${x}" y="${y-5}" text-anchor="middle" font-size="12" font-weight="bold" fill="#003049">${t}</text></g>`};
+const bub=(x,y,t)=>{const w=t.length*6.4+16;x=Math.max(w/2+4,Math.min(516-w/2,x));return `<g pointer-events="none"><rect x="${x-w/2}" y="${y-20}" width="${w}" height="22" rx="8" fill="#fff" stroke="#1e2a38" stroke-width="2"/><text x="${x}" y="${y-5}" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e2a38">${t}</text></g>`};
 function dialSVG(r,i){const a=(-135+(r.cur-r.min)/(r.max-r.min)*270)*Math.PI/180,R=40,P=(q,d)=>[r.cx+Math.sin(q)*d,r.cy-Math.cos(q)*d];let t="";
- for(let k=0;k<=10;k++){const q=(-135+k*27)*Math.PI/180,u=P(q,R-2),w=P(q,R-(k%5?8:12));t+=`<line x1="${u[0]}" y1="${u[1]}" x2="${w[0]}" y2="${w[1]}" stroke="#003049" stroke-width="2"/>`;
-  if(k%5==0){const l=P(q,R-21);t+=`<text x="${l[0]}" y="${l[1]+3}" text-anchor="middle" font-size="8" fill="#003049">${+(r.min+(r.max-r.min)*k/10).toFixed(1)}</text>`}}
+ for(let k=0;k<=10;k++){const q=(-135+k*27)*Math.PI/180,u=P(q,R-2),w=P(q,R-(k%5?8:12));t+=`<line x1="${u[0]}" y1="${u[1]}" x2="${w[0]}" y2="${w[1]}" stroke="#1e2a38" stroke-width="2"/>`;
+  if(k%5==0){const l=P(q,R-21);t+=`<text x="${l[0]}" y="${l[1]+3}" text-anchor="middle" font-size="8" fill="#1e2a38">${+(r.min+(r.max-r.min)*k/10).toFixed(1)}</text>`}}
  const n=P(a,R-14);
- return G(i,r,"pointer",`<circle cx="${r.cx}" cy="${r.cy}" r="${R+5}" fill="#669BBC" stroke="#003049" stroke-width="3"/><circle cx="${r.cx}" cy="${r.cy}" r="${R}" fill="#FDF0D5" stroke="#003049" stroke-width="2"/>${t}<line x1="${r.cx}" y1="${r.cy}" x2="${n[0]}" y2="${n[1]}" stroke="#C1121F" stroke-width="3" stroke-linecap="round"/><circle cx="${r.cx}" cy="${r.cy}" r="8" fill="#003049"/>`)+`<text x="${r.cx}" y="${r.cy+R+17}" text-anchor="middle" font-size="11" font-weight="bold" fill="#003049">${r.k}</text><text x="${r.cx}" y="${r.cy+R+30}" text-anchor="middle" font-size="12" fill="#003049">${fv(r)}</text>`}
+ return G(i,r,"pointer",`<circle cx="${r.cx}" cy="${r.cy}" r="${R+5}" fill="#8a95a1" stroke="#1e2a38" stroke-width="3"/><circle cx="${r.cx}" cy="${r.cy}" r="${R}" fill="#fff" stroke="#1e2a38" stroke-width="2"/>${t}<line x1="${r.cx}" y1="${r.cy}" x2="${n[0]}" y2="${n[1]}" stroke="#e4412f" stroke-width="3" stroke-linecap="round"/><circle cx="${r.cx}" cy="${r.cy}" r="8" fill="#1e2a38"/>`)+`<text x="${r.cx}" y="${r.cy+R+17}" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e2a38">${r.k}</text><text x="${r.cx}" y="${r.cy+R+30}" text-anchor="middle" font-size="12" fill="#1e2a38">${fv(r)}</text>`}
 function drawLaser(R,act){const hy0=posY(R[2]),tip=hy0+55,hy=hy0-35,fy=posY(R[1]),p=R[0].cur,d=+(0.7-p/30).toFixed(2),ph=-((Date.now()/1000)%d).toFixed(2);let rl="",sl="";
- for(let k=0;k<=6;k++)rl+=`<line x1="414" y1="${290-k*10}" x2="${k%2?424:428}" y2="${290-k*10}" stroke="#003049" stroke-width="2"/>`;
- for(let k=0;k<16;k++)sl+=`<polygon points="${112+k*25},270 ${137+k*25},270 ${124.5+k*25},282" fill="#669BBC"/>`;
- const T=(x,y,t,c="#003049",f=11)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${f}" font-weight="bold" fill="${c}">${t}</text>`;
- return `<rect x="0" y="282" width="520" height="18" fill="#669BBC"/>${sl}<rect x="110" y="250" width="400" height="20" fill="#FDF0D5" stroke="#003049" stroke-width="3"/>${T(470,264,"Chapa")}
- <rect x="110" y="18" width="310" height="26" rx="4" fill="#003049" stroke="#003049" stroke-width="3"/><rect x="215" y="44" width="70" height="22" fill="#669BBC" stroke="#003049" stroke-width="3"/><rect x="243" y="66" width="14" height="${hy-66}" fill="#669BBC" stroke="#003049" stroke-width="2"/>
- <path d="M115 31 C175 31 175 ${hy-10} 225 ${hy+10}" fill="none" stroke="#C1121F" stroke-width="6"/>
- <rect x="42" y="190" width="66" height="92" rx="14" fill="#669BBC" stroke="#003049" stroke-width="3"/><rect x="52" y="200" width="8" height="70" rx="4" fill="#FDF0D5" fill-opacity=".35"/>${T(80,248,"O₂","#FDF0D5",16)}<rect x="62" y="162" width="26" height="28" rx="4" fill="#669BBC" stroke="#003049" stroke-width="3"/><rect x="70" y="150" width="10" height="14" fill="#003049"/>
- <path d="M88 176 H165 V${hy+30} H225" fill="none" stroke="#003049" stroke-width="5"/>
- <g pointer-events="none"><line x1="250" y1="${tip+2}" x2="250" y2="248" stroke="#669BBC" stroke-width="${1+p/4}" stroke-dasharray="3 4" stroke-opacity="${(.25+p/20).toFixed(2)}"><animate attributeName="stroke-dashoffset" from="0" to="-7" dur="${d}s" begin="${ph}s" repeatCount="indefinite"/></line><line x1="${244-p*3}" y1="247" x2="${256+p*3}" y2="247" stroke="#669BBC" stroke-width="2" stroke-dasharray="3 4" stroke-opacity="${(.25+p/20).toFixed(2)}"/></g>
- ${G(2,R[2],"ns-resize",`<rect x="222" y="${hy}" width="56" height="45" rx="6" fill="#003049" stroke="#003049" stroke-width="3"/><rect x="228" y="${hy+45}" width="44" height="25" fill="#669BBC" stroke="#003049" stroke-width="3"/><rect x="232" y="${hy+8}" width="36" height="24" rx="4" fill="#FDF0D5" stroke="#003049" stroke-width="2"/><ellipse cx="250" cy="${hy+22}" rx="14" ry="5" fill="#669BBC" stroke="#003049" stroke-width="2"/><polygon points="228,${hy+70} 272,${hy+70} 257,${tip} 243,${tip}" fill="#669BBC" stroke="#003049" stroke-width="3"/><text x="302" y="${hy+30}" text-anchor="middle" font-size="14" fill="#003049">▲▼</text>`)}
- <line x1="324" y1="${tip}" x2="324" y2="250" stroke="#C1121F" stroke-width="3"/><line x1="318" y1="${tip}" x2="330" y2="${tip}" stroke="#C1121F" stroke-width="2"/><line x1="318" y1="250" x2="330" y2="250" stroke="#C1121F" stroke-width="2"/>${T(342,(tip+250)/2+4,"altura","#003049",10)}
- <line x1="420" y1="230" x2="420" y2="290" stroke="#003049" stroke-width="3"/>${rl}${T(444,254,"0","#003049",9)}${T(444,234,"+2","#003049",9)}${T(444,292,"-4","#003049",9)}${T(455,222,"Foco")}
- ${G(1,R[1],"ns-resize",`<polygon points="228,${hy+34} 272,${hy+34} 250,${fy}" fill="#C1121F" fill-opacity=".45" stroke="#C1121F" stroke-width="2" pointer-events="none"/><line x1="254" y1="${fy}" x2="406" y2="${fy}" stroke="#C1121F" stroke-width="2" stroke-dasharray="5 4" pointer-events="none"/><circle cx="250" cy="${fy}" r="8" fill="#669BBC" stroke="#003049" stroke-width="3"/><polygon points="418,${fy} 436,${fy-10} 436,${fy+10}" fill="#669BBC" stroke="#003049" stroke-width="3"/>`)}
- <rect x="425" y="24" width="88" height="66" rx="6" fill="#003049" stroke="#003049" stroke-width="3"/><text x="431" y="38" font-size="9" fill="#669BBC" font-family="monospace">CNC LASER</text><text x="431" y="54" font-size="10" fill="#FDF0D5" font-family="monospace">G ${fv(R[0])}</text><text x="431" y="68" font-size="10" fill="#FDF0D5" font-family="monospace">F ${fv(R[1])}</text><text x="431" y="82" font-size="10" fill="#FDF0D5" font-family="monospace">H ${fv(R[2])}</text>
+ for(let k=0;k<=6;k++)rl+=`<line x1="414" y1="${290-k*10}" x2="${k%2?424:428}" y2="${290-k*10}" stroke="#1e2a38" stroke-width="2"/>`;
+ for(let k=0;k<16;k++)sl+=`<polygon points="${112+k*25},270 ${137+k*25},270 ${124.5+k*25},282" fill="#6b7785"/>`;
+ const T=(x,y,t,c="#1e2a38",f=11)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${f}" font-weight="bold" fill="${c}">${t}</text>`;
+ return `<rect x="0" y="282" width="520" height="18" fill="#8a95a1"/>${sl}<rect x="110" y="250" width="400" height="20" fill="#b9c2cc" stroke="#1e2a38" stroke-width="3"/>${T(470,264,"Chapa")}
+ <rect x="110" y="18" width="310" height="26" rx="4" fill="#4a5a6a" stroke="#1e2a38" stroke-width="3"/><rect x="215" y="44" width="70" height="22" fill="#6b7785" stroke="#1e2a38" stroke-width="3"/><rect x="243" y="66" width="14" height="${hy-66}" fill="#8a95a1" stroke="#1e2a38" stroke-width="2"/>
+ <path d="M115 31 C175 31 175 ${hy-10} 225 ${hy+10}" fill="none" stroke="#e0a31a" stroke-width="6"/>
+ <rect x="42" y="190" width="66" height="92" rx="14" fill="#4a90d9" stroke="#1e2a38" stroke-width="3"/><rect x="52" y="200" width="8" height="70" rx="4" fill="#fff" fill-opacity=".35"/>${T(80,248,"O₂","#fff",16)}<rect x="62" y="162" width="26" height="28" rx="4" fill="#8a95a1" stroke="#1e2a38" stroke-width="3"/><rect x="70" y="150" width="10" height="14" fill="#1e2a38"/>
+ <path d="M88 176 H165 V${hy+30} H225" fill="none" stroke="#1e2a38" stroke-width="5"/>
+ <g pointer-events="none"><line x1="250" y1="${tip+2}" x2="250" y2="248" stroke="#4a90d9" stroke-width="${1+p/4}" stroke-dasharray="3 4" stroke-opacity="${(.25+p/20).toFixed(2)}"><animate attributeName="stroke-dashoffset" from="0" to="-7" dur="${d}s" begin="${ph}s" repeatCount="indefinite"/></line><line x1="${244-p*3}" y1="247" x2="${256+p*3}" y2="247" stroke="#4a90d9" stroke-width="2" stroke-dasharray="3 4" stroke-opacity="${(.25+p/20).toFixed(2)}"/></g>
+ ${G(2,R[2],"ns-resize",`<rect x="222" y="${hy}" width="56" height="45" rx="6" fill="#2b4a6f" stroke="#1e2a38" stroke-width="3"/><rect x="228" y="${hy+45}" width="44" height="25" fill="#6b7785" stroke="#1e2a38" stroke-width="3"/><rect x="232" y="${hy+8}" width="36" height="24" rx="4" fill="#dfeaf2" stroke="#1e2a38" stroke-width="2"/><ellipse cx="250" cy="${hy+22}" rx="14" ry="5" fill="#9fd4ee" stroke="#1e2a38" stroke-width="2"/><polygon points="228,${hy+70} 272,${hy+70} 257,${tip} 243,${tip}" fill="#8a95a1" stroke="#1e2a38" stroke-width="3"/><text x="302" y="${hy+30}" text-anchor="middle" font-size="14" fill="#1e2a38">▲▼</text>`)}
+ <line x1="324" y1="${tip}" x2="324" y2="250" stroke="#e4412f" stroke-width="3"/><line x1="318" y1="${tip}" x2="330" y2="${tip}" stroke="#e4412f" stroke-width="2"/><line x1="318" y1="250" x2="330" y2="250" stroke="#e4412f" stroke-width="2"/>${T(342,(tip+250)/2+4,"altura","#1e2a38",10)}
+ <line x1="420" y1="230" x2="420" y2="290" stroke="#1e2a38" stroke-width="3"/>${rl}${T(444,254,"0","#1e2a38",9)}${T(444,234,"+2","#1e2a38",9)}${T(444,292,"-4","#1e2a38",9)}${T(455,222,"Foco")}
+ ${G(1,R[1],"ns-resize",`<polygon points="228,${hy+34} 272,${hy+34} 250,${fy}" fill="#e4412f" fill-opacity=".45" stroke="#e4412f" stroke-width="2" pointer-events="none"/><line x1="254" y1="${fy}" x2="406" y2="${fy}" stroke="#e4412f" stroke-width="2" stroke-dasharray="5 4" pointer-events="none"/><circle cx="250" cy="${fy}" r="8" fill="#ffc933" stroke="#1e2a38" stroke-width="3"/><polygon points="418,${fy} 436,${fy-10} 436,${fy+10}" fill="#ffc933" stroke="#1e2a38" stroke-width="3"/>`)}
+ <rect x="425" y="24" width="88" height="66" rx="6" fill="#10181f" stroke="#1e2a38" stroke-width="3"/><text x="431" y="38" font-size="9" fill="#9fd4ee" font-family="monospace">CNC LASER</text><text x="431" y="54" font-size="10" fill="#7CFC9A" font-family="monospace">G ${fv(R[0])}</text><text x="431" y="68" font-size="10" fill="#7CFC9A" font-family="monospace">F ${fv(R[1])}</text><text x="431" y="82" font-size="10" fill="#7CFC9A" font-family="monospace">H ${fv(R[2])}</text>
  ${dialSVG(R[0],0)}${act===0?bub(75,34,R[0].k+": "+fv(R[0])):""}${act===2?bub(302,hy-8,R[2].k+": "+fv(R[2])):""}${act===1?bub(440,fy-18,R[1].k+": "+fv(R[1])):""}`}
 function drawPress(R,act){const yc=posY(R[1]),yb=yc+20,d=+(60/R[2].cur).toFixed(2),ph=-((Date.now()/1000)%d).toFixed(2);let sk="",cl="",lc="";
- for(let k=0;k<6;k++){const q=k*Math.PI/3;sk+=`<line x1="75" y1="42" x2="${75+Math.sin(q)*26}" y2="${42-Math.cos(q)*26}" stroke="#003049" stroke-width="4"/>`}
- for(let k=0;k<7;k++){cl+=`<circle cx="161" cy="${118+k*19}" r="2.5" fill="#C1121F"/><circle cx="359" cy="${118+k*19}" r="2.5" fill="#C1121F"/>`}
- [[105,"220"],[135,"205"],[165,"190"]].forEach(a=>{lc+=`<line x1="108" y1="${a[0]}" x2="116" y2="${a[0]}" stroke="#003049" stroke-width="2"/><text x="92" y="${a[0]+4}" text-anchor="end" font-size="9" fill="#003049">${a[1]}</text>`});
- const T=(x,y,t,c="#003049",f=11)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${f}" font-weight="bold" fill="${c}">${t}</text>`;
- return `<rect x="0" y="285" width="520" height="15" fill="#669BBC"/>
- <rect x="120" y="40" width="24" height="245" fill="#003049" stroke="#003049" stroke-width="3"/><rect x="376" y="40" width="24" height="245" fill="#003049" stroke="#003049" stroke-width="3"/>
- <rect x="110" y="20" width="300" height="40" rx="6" fill="#003049" stroke="#003049" stroke-width="3"/><rect x="100" y="36" width="14" height="12" fill="#003049"/>
- <circle cx="75" cy="42" r="30" fill="#669BBC" stroke="#003049" stroke-width="4"/><g>${sk}<circle cx="75" cy="20" r="4" fill="#C1121F"/><animateTransform attributeName="transform" type="rotate" from="0 75 42" to="360 75 42" dur="${d}s" begin="${ph}s" repeatCount="indefinite"/></g><circle cx="75" cy="42" r="8" fill="#003049"/>${T(75,84,"Volante","#003049",10)}
- <rect x="130" y="250" width="260" height="35" fill="#003049" stroke="#003049" stroke-width="3"/><rect x="180" y="225" width="160" height="25" fill="#669BBC" stroke="#003049" stroke-width="3"/><rect x="165" y="219" width="190" height="6" fill="#FDF0D5" stroke="#003049" stroke-width="2"/>${T(260,242,"Matriz","#003049",10)}
- <rect x="158" y="110" width="6" height="140" fill="#003049"/><rect x="356" y="110" width="6" height="140" fill="#003049"/>${cl}
- <rect x="250" y="60" width="20" height="${yb-100}" fill="#003049"/>
- <line x1="108" y1="105" x2="108" y2="165" stroke="#003049" stroke-width="3"/>${lc}<polygon points="98,${yc-7} 98,${yc+7} 110,${yc}" fill="#C1121F" stroke="#003049" stroke-width="2"/>
- ${G(1,R[1],"ns-resize",`<rect x="150" y="${yb-40}" width="220" height="40" rx="6" fill="#C1121F" stroke="#003049" stroke-width="3"/><rect x="144" y="${yb-40}" width="6" height="40" fill="#003049"/><rect x="370" y="${yb-40}" width="6" height="40" fill="#003049"/><rect x="190" y="${yb}" width="140" height="10" fill="#003049" stroke="#003049" stroke-width="2"/><rect x="225" y="${yb+10}" width="70" height="14" fill="#669BBC" stroke="#003049" stroke-width="3"/><text x="260" y="${yb-14}" text-anchor="middle" font-size="12" font-weight="bold" fill="#FDF0D5">Martelo ▲▼</text>`)}
- <rect x="414" y="54" width="104" height="244" rx="8" fill="#FDF0D5" stroke="#003049" stroke-width="3"/>${dialSVG(R[2],2)}${dialSVG(R[0],0)}
+ for(let k=0;k<6;k++){const q=k*Math.PI/3;sk+=`<line x1="75" y1="42" x2="${75+Math.sin(q)*26}" y2="${42-Math.cos(q)*26}" stroke="#1e2a38" stroke-width="4"/>`}
+ for(let k=0;k<7;k++){cl+=`<circle cx="161" cy="${118+k*19}" r="2.5" fill="#e4412f"/><circle cx="359" cy="${118+k*19}" r="2.5" fill="#e4412f"/>`}
+ [[105,"220"],[135,"205"],[165,"190"]].forEach(a=>{lc+=`<line x1="108" y1="${a[0]}" x2="116" y2="${a[0]}" stroke="#1e2a38" stroke-width="2"/><text x="92" y="${a[0]+4}" text-anchor="end" font-size="9" fill="#1e2a38">${a[1]}</text>`});
+ const T=(x,y,t,c="#1e2a38",f=11)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${f}" font-weight="bold" fill="${c}">${t}</text>`;
+ return `<rect x="0" y="285" width="520" height="15" fill="#8a95a1"/>
+ <rect x="120" y="40" width="24" height="245" fill="#4a5a6a" stroke="#1e2a38" stroke-width="3"/><rect x="376" y="40" width="24" height="245" fill="#4a5a6a" stroke="#1e2a38" stroke-width="3"/>
+ <rect x="110" y="20" width="300" height="40" rx="6" fill="#2b4a6f" stroke="#1e2a38" stroke-width="3"/><rect x="100" y="36" width="14" height="12" fill="#1e2a38"/>
+ <circle cx="75" cy="42" r="30" fill="#8a95a1" stroke="#1e2a38" stroke-width="4"/><g>${sk}<circle cx="75" cy="20" r="4" fill="#e4412f"/><animateTransform attributeName="transform" type="rotate" from="0 75 42" to="360 75 42" dur="${d}s" begin="${ph}s" repeatCount="indefinite"/></g><circle cx="75" cy="42" r="8" fill="#1e2a38"/>${T(75,84,"Volante","#1e2a38",10)}
+ <rect x="130" y="250" width="260" height="35" fill="#2b4a6f" stroke="#1e2a38" stroke-width="3"/><rect x="180" y="225" width="160" height="25" fill="#8a95a1" stroke="#1e2a38" stroke-width="3"/><rect x="165" y="219" width="190" height="6" fill="#b9c2cc" stroke="#1e2a38" stroke-width="2"/>${T(260,242,"Matriz","#1e2a38",10)}
+ <rect x="158" y="110" width="6" height="140" fill="#4a5a6a"/><rect x="356" y="110" width="6" height="140" fill="#4a5a6a"/>${cl}
+ <rect x="250" y="60" width="20" height="${yb-100}" fill="#1e2a38"/>
+ <line x1="108" y1="105" x2="108" y2="165" stroke="#1e2a38" stroke-width="3"/>${lc}<polygon points="98,${yc-7} 98,${yc+7} 110,${yc}" fill="#e4412f" stroke="#1e2a38" stroke-width="2"/>
+ ${G(1,R[1],"ns-resize",`<rect x="150" y="${yb-40}" width="220" height="40" rx="6" fill="#e4412f" stroke="#1e2a38" stroke-width="3"/><rect x="144" y="${yb-40}" width="6" height="40" fill="#1e2a38"/><rect x="370" y="${yb-40}" width="6" height="40" fill="#1e2a38"/><rect x="190" y="${yb}" width="140" height="10" fill="#4a5a6a" stroke="#1e2a38" stroke-width="2"/><rect x="225" y="${yb+10}" width="70" height="14" fill="#8a95a1" stroke="#1e2a38" stroke-width="3"/><text x="260" y="${yb-14}" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">Martelo ▲▼</text>`)}
+ <rect x="414" y="54" width="104" height="244" rx="8" fill="#dfe6ec" stroke="#1e2a38" stroke-width="3"/>${dialSVG(R[2],2)}${dialSVG(R[0],0)}
  ${act===0?bub(466,44,R[0].k+": "+fv(R[0])):""}${act===2?bub(466,44,R[2].k+": "+fv(R[2])):""}${act===1?bub(60,yc-12,R[1].k+": "+fv(R[1])):""}`}
 
 /* ===== PRENSA (EXEMPLO: trocar pelos dados reais da IT da prensa) ===== */
@@ -144,10 +144,10 @@ const IT2=[["SUP-110","SAE 1010","1,5","MT-11","Óleo leve","25","210","40"],["S
 function mk2(){const W="Passo fora de ordem. Revise o procedimento.";return[
  [ // 0 Segurança
   {t:"multi",h:"1. Vista os EPIs",p:"Selecione todos os EPIs exigidos para operar esta prensa.",it:[
-   ["🥽","Óculos de segurança com proteção lateral",1],["🥽","Óculos de segurança sem proteção lateral",0],["🕶️","Óculos de solda (filtro escuro)",0],["🧤","Luva de raspa de punho curto",1],["🧤","Luva de tecido de punho longo",0],["🥾","Botina com biqueira de aço",1],["👞","Sapato de couro sem biqueira",0],["🎧","Protetor auricular tipo concha",1],["👷","Capacete",0],["⌚","Relógio e pulseira",0],["🧥","Avental de PVC",0],["🥼","Jaleco",1]],
+   ["🥽","Óculos de proteção",1],["🧤","Luva de raspa de punho curto",1],["🧤","Luva de tecido de punho longo",0],["🥾","Botina com biqueira de aço",1],["👞","Sapato de couro sem biqueira",0],["🎧","Protetor auricular tipo concha",1],["👷","Capacete",0],["🥼","Jaleco",1],["🧥","Avental de PVC",0],["⌚","Relógio e pulseira",0],["🧢","Boné de pano",0],["🩴","Chinelo",0]],
    w:"Há EPIs errados ou faltando. Revise."},
   {t:"multi",h:"2. Identifique os EPCs",p:"Selecione o que é proteção coletiva (EPC) deste posto. EPI não vale.",it:[
-   ["🛡️","Cortina de luz",1],["🥽","Óculos de segurança com proteção lateral",0],["🖐️","Comando bimanual",1],["🧤","Luva de raspa de punho curto",0],["⚙️","Protetor fixo do volante",1],["🎧","Protetor auricular tipo concha",0],["🛑","Botão de parada de emergência",1],["🥾","Botina com biqueira de aço",0],["⚠️","Sinalização e faixa de risco no piso",1],["🥼","Jaleco",0],["👷","Capacete",0],["🧥","Avental de PVC",0]],
+   ["🛡️","Cortina de luz",1],["🥽","Óculos de proteção",0],["🖐️","Comando bimanual",1],["🧤","Luva de raspa de punho curto",0],["⚙️","Protetor fixo do volante",1],["🎧","Protetor auricular tipo concha",0],["🛑","Botão de parada de emergência",1],["🥾","Botina com biqueira de aço",0],["⚠️","Sinalização e faixa de risco no piso",1],["🥼","Jaleco",0],["👷","Capacete",0],["🧥","Avental de PVC",0]],
    w:"Há itens errados ou faltando. EPC protege todos; EPI protege só quem usa."},
   {t:"multi",h:"3. Inspecione a área",p:"Você chegou ao posto. Marque tudo o que impede iniciar a operação.",it:[
    ["⚙️","Protetor do volante instalado com apenas 2 dos 4 parafusos",1],["🛡️","Cortina de luz alinhada e testada no turno",0],["🖐️","Botão direito do bimanual travado com um pedaço de madeira",1],["🛢️","Lubrificação no nível, sem vazamento",0],["🛑","Botão de emergência que não trava ao ser pressionado",1],["🔌","Painel elétrico fechado, sem fios expostos",0],["🟨","Poça de óleo no piso em frente ao operador",1],["🗑️","Área limpa, sem sucata no acesso à saída",0],["🔩","Grampos de fixação da matriz folgados",1],["⚠️","Sinalização de zona de risco visível ao redor da prensa",0],["🦶","Pedal de acionamento protegido e fora de uso",0],["📋","Registro do teste de tempo de parada dentro do prazo",0]],
@@ -173,44 +173,45 @@ const LV=[
  st:[["🦺","Segurança"],["🔧","Máquina"],["💾","Software"],["💻","Código"],["🎚️","Ajuste"],["🔥","Cortar"]],keys:["seg","maq","sw","cod","aj"],
  it:{t:"IT-LASER-001",info:"Laser de fibra 3 kW, 1064 nm. Potência e velocidade vêm do programa; não ajustar. Arquivo FLANGE_3MM.dxf: unidade mm, escala 1:1, contornos fechados.",head:["Peça","Material","Esp.","Gás","Bico","Pressão","Foco","Altura"],rows:IT1,hl:"FLG-203",note:"Esp., bico, foco e altura em mm; pressão em bar. Tolerâncias: pressão ±0,1 bar, foco ±0,5 mm, altura ±0,2 mm."},
  fin:{h:"Cortar a peça",msg:"🔥 Cortando a peça...",
-  svg:`<svg viewBox="0 0 300 160" width="100%" style="max-height:240px;background:#669BBC;border:4px solid var(--ink);border-radius:16px"><rect x="30" y="20" width="240" height="120" fill="#FDF0D5" stroke="#003049" stroke-width="3"/><circle id="p1" cx="150" cy="80" r="50" fill="none" stroke="#C1121F" stroke-width="3" stroke-dasharray="315" stroke-dashoffset="315"/><circle id="p2" cx="150" cy="80" r="14" fill="none" stroke="#C1121F" stroke-width="3" stroke-dasharray="90" stroke-dashoffset="90"/></svg>`,
+  svg:`<svg viewBox="0 0 300 160" width="100%" style="max-height:240px;background:#6b7785;border:4px solid var(--ink);border-radius:16px"><rect x="30" y="20" width="240" height="120" fill="#b9c2cc" stroke="#1e2a38" stroke-width="3"/><circle id="p1" cx="150" cy="80" r="50" fill="none" stroke="#e4412f" stroke-width="3" stroke-dasharray="315" stroke-dashoffset="315"/><circle id="p2" cx="150" cy="80" r="14" fill="none" stroke="#e4412f" stroke-width="3" stroke-dasharray="90" stroke-dashoffset="90"/></svg>`,
   anim:d=>{let k=0;const a=$("#p1"),b=$("#p2");const iv=setInterval(()=>{k+=2;b.style.strokeDashoffset=Math.max(0,90-k*2);a.style.strokeDashoffset=Math.max(0,315-Math.max(0,k-45)*4);if(k>=125){clearInterval(iv);d()}},40)}}},
 {ic:"🔨",nome:"Prensa industrial – suporte",ped:{n:"12",cli:"Setor de Soldagem",q:"10× SUP-120"},mk:mk2,
  st:[["🦺","Segurança"],["🧰","Ferramenta"],["📋","Montagem"],["🎚️","Ajuste"],["🔨","Prensar"]],keys:["seg","maq","cod","aj"],
  it:{t:"IT-PRENSA-001",info:"Prensa excêntrica 80 t, comando bimanual e cortina de luz. Peças em chapa dobrada.",head:["Peça","Material","Esp.","Matriz","Lubrif.","Força","Altura","Golpes"],rows:IT2,hl:"SUP-120",note:"Esp. e altura de fechamento em mm; força em t; golpes por minuto. Tolerâncias: força ±2 t, altura ±1 mm, golpes ±2."},
  fin:{h:"Prensar a peça",msg:"🔨 Prensando a peça...",
-  svg:`<svg viewBox="0 0 300 160" width="100%" style="max-height:240px;background:#669BBC;border:4px solid var(--ink);border-radius:16px"><rect x="30" y="140" width="240" height="16" fill="#003049"/><rect x="90" y="116" width="120" height="24" fill="#669BBC" stroke="#003049" stroke-width="3"/><rect x="80" y="110" width="140" height="6" fill="#FDF0D5"/><rect x="140" y="0" width="20" height="30" fill="#003049"/><rect id="ram" x="90" y="20" width="120" height="40" fill="#C1121F" stroke="#003049" stroke-width="3"/></svg>`,
+  svg:`<svg viewBox="0 0 300 160" width="100%" style="max-height:240px;background:#6b7785;border:4px solid var(--ink);border-radius:16px"><rect x="30" y="140" width="240" height="16" fill="#2b4a6f"/><rect x="90" y="116" width="120" height="24" fill="#8a95a1" stroke="#1e2a38" stroke-width="3"/><rect x="80" y="110" width="140" height="6" fill="#b9c2cc"/><rect x="140" y="0" width="20" height="30" fill="#1e2a38"/><rect id="ram" x="90" y="20" width="120" height="40" fill="#e4412f" stroke="#1e2a38" stroke-width="3"/></svg>`,
   anim:d=>{let k=0;const r=$("#ram");const iv=setInterval(()=>{k++;r.setAttribute("y",20+50*Math.abs(Math.sin(k*Math.PI/20)));if(k>=60){clearInterval(iv);d()}},50)}}}
 ];
 
 /* ===== BANCO DE DADOS =====
-   Para ATIVAR: (1) suba o backend_banco.js, (2) comente as funções de "MODO TESTE" abaixo,
-   (3) descomente o bloco "BANCO REAL" e ajuste API_URL. */
+   Para ATIVAR: (1) crie o banco com banco_sg_coi.sql e suba o backend_banco.js,
+   (2) comente o bloco "MODO TESTE", (3) descomente o bloco "BANCO REAL" e ajuste API_URL. */
 
-// --- MODO TESTE (sem banco): aceita qualquer matrícula e só guarda no navegador ---
-async function validarMatricula(mat){return {matricula:mat,nome:null}}
+// --- MODO TESTE (sem banco): aceita qualquer matrícula e senha. o botão Funcionário/Gestor define o acesso ---
+async function validarMatricula(mat,senha,modo){return {matricula:mat,nome:null,cargo:modo=="gestor"?"gestor":"operador"}}
 async function enviarSessao(r){return false}
 async function buscarHistorico(mat){return load().filter(r=>String(r.matricula)==String(mat)).reverse()}
 async function buscarRanking(){const m={};load().forEach(r=>{const k=r.maquina+"|"+r.matricula,o=m[k];if(!o||r.nota>o.melhor||(r.nota==o.melhor&&r.tempo_s<o.tempo_s))m[k]={maquina:r.maquina,matricula:r.matricula,nome:r.nome,melhor:r.nota,tempo_s:r.tempo_s}});return Object.values(m)}
+async function buscarPainel(){return load()}
+var BANCO=false;
 
 // --- BANCO REAL (descomente) ---
 // const API_URL="http://localhost:3000";   // endereço do servidor na rede da fábrica
-// async function validarMatricula(mat){
+// let TOKEN=null;
+// const hd=()=>({"Content-Type":"application/json","Authorization":"Bearer "+TOKEN});
+// async function validarMatricula(mat,senha){
 //   try{
-//     const r=await fetch(API_URL+"/api/operador/"+encodeURIComponent(mat));
-//     if(r.status==404)return null;          // matrícula não cadastrada
+//     const r=await fetch(API_URL+"/api/login",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({matricula:mat,senha})});
+//     if(r.status==401)return null;            // matrícula ou senha incorreta
 //     if(!r.ok)return {erro:"offline"};
-//     return await r.json();                 // {matricula, nome, setor}
+//     const u=await r.json();TOKEN=u.token;return u;   // {token, matricula, nome, cargo}
 //   }catch(e){return {erro:"offline"}}
 // }
-// async function enviarSessao(r){
-//   try{
-//     const x=await fetch(API_URL+"/api/sessoes",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(r)});
-//     return x.ok;
-//   }catch(e){return false}
-// }
-// async function buscarHistorico(mat){const r=await fetch(API_URL+"/api/historico/"+encodeURIComponent(mat));if(!r.ok)throw 0;return await r.json()}
-// async function buscarRanking(){const r=await fetch(API_URL+"/api/ranking");if(!r.ok)throw 0;return await r.json()}
+// async function enviarSessao(r){try{const x=await fetch(API_URL+"/api/sessoes",{method:"POST",headers:hd(),body:JSON.stringify(r)});return x.ok}catch(e){return false}}
+// async function buscarHistorico(mat){const r=await fetch(API_URL+"/api/historico",{headers:hd()});if(!r.ok)throw 0;return await r.json()}
+// async function buscarRanking(){const r=await fetch(API_URL+"/api/ranking",{headers:hd()});if(!r.ok)throw 0;return await r.json()}
+// async function buscarPainel(){const r=await fetch(API_URL+"/api/gestor/painel",{headers:hd()});if(!r.ok)throw new Error("erro "+r.status);return await r.json()}
+// var BANCO=true;
 
 // reenvia sessões que ficaram só no navegador (ex.: servidor estava fora)
 async function sincronizar(){const h=load();let ch=0;for(const r of h){if(!r.enviado&&await enviarSessao(r)){r.enviado=1;ch=1}}
@@ -221,19 +222,22 @@ function err(st,n=1){S.er[st]+=n;const g=S.D[st][S.sg[st]];if(g)g.e=(g.e||0)+n}
 function fmt(s){return String(s/60|0).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
 const load=()=>{try{return JSON.parse(localStorage.getItem(KEY)||"[]")}catch(e){return[]}};
 
+let MODO="op";
 function start(){
-  A.innerHTML=`<div class="card"><h1>SG_COI</h1><p>Treinamento de operadores.</p>
-  <p>Treino de 5 a 15 minutos.</p><p><small>Versão 1.2</small></p>
-  <label>Nome do operador (só no modo teste)<input id="nm" autocomplete="off"></label><label>Matrícula<input id="mt" autocomplete="off"></label>
+  A.innerHTML=`<div class="card"><h1 style="text-align:center">SG_COI</h1><p>Treinamento de operadores.</p>
+  <p>Treino de 5 a 15 minutos.</p>
+  <div class="grid" style="margin:8px 0"><button class="btn sel" id="m1">👷 Funcionário</button><button class="btn alt" id="m2">🧑‍💼 Gestor</button></div>
+  <label>Nome (só no modo teste)<input id="nm" autocomplete="off"></label><label>Matrícula<input id="mt" autocomplete="off"></label><label>Senha<input id="pw" type="password" autocomplete="off"></label>
   <button class="btn" id="go">▶ Começar</button></div>`;
   $("#go").onclick=async()=>{let nome=$("#nm").value.trim();const mat=$("#mt").value.trim();
     if(!mat)return toast("Digite sua matrícula.",0);
-    const op=await validarMatricula(mat);
+    const op=await validarMatricula(mat,$("#pw").value,MODO),want=MODO=="gestor"?"gestor":"operador";
     if(op&&op.erro=="offline")return toast("Sem conexão com o banco de dados. Chame o líder.",0);
-    if(!op)return toast("Matrícula não encontrada. Procure seu líder.",0);
+    if(!op)return toast("Matrícula ou senha incorreta.",0);
+    if(op.cargo&&op.cargo!=want)return toast(MODO=="gestor"?"Esta matrícula não é de gestor.":"Esta matrícula é de gestor. Escolha Gestor.",0);
     nome=op.nome||nome;if(!nome)return toast("Digite seu nome.",0);
-    OP={nome,mat};menu()};
-  sincronizar();
+    OP={nome,mat,cargo:want};sincronizar();want=="gestor"?gestorView():menu()};
+  MODO="op";const sm=m=>{MODO=m;$("#m1").className="btn "+(m=="op"?"sel":"alt");$("#m2").className="btn "+(m=="gestor"?"sel":"alt")};$("#m1").onclick=()=>sm("op");$("#m2").onclick=()=>sm("gestor");
 }
 
 let OP;
@@ -245,9 +249,39 @@ function hrView(h,rk){const el=$("#hr");if(!el)return;
   const best=h.length?Math.max(...h.map(r=>r.nota)):"-",avg=h.length?Math.round(h.reduce((a,r)=>a+r.nota,0)/h.length):"-",me=r=>String(r.matricula)==String(OP.mat);
   const L=rk.filter(r=>r.maquina==LV[rkI].nome).sort((a,b)=>b.melhor-a.melhor||a.tempo_s-b.tempo_s),pos=L.findIndex(me);
   el.innerHTML=`<h2>📈 Seu histórico</h2><p>Sessões: <b>${h.length}</b> · Melhor nota: <b>${best}</b> · Média: <b>${avg}</b></p>${h.length?`<table><tr><th>Data</th><th>Máquina</th><th>Nota</th><th>Tempo</th><th>Resultado</th></tr>${h.slice(0,8).map(r=>`<tr><td>${r.data.slice(8,10)}/${r.data.slice(5,7)}</td><td>${r.maquina.split(" ")[0]}</td><td>${r.nota}</td><td>${fmt(r.tempo_s)}</td><td>${r.aprovado?"✅ Aprovado":"🔁 Refazer"}</td></tr>`).join("")}</table>`:"<p>Você ainda não fez nenhum treino.</p>"}
-  <h2 style="margin-top:14px">🏆 Ranking</h2><div class="grid" style="margin:6px 0">${LV.map((l,i)=>`<button class="btn ${i==rkI?"":"alt"}" data-k="${i}">${l.ic} ${l.nome.split(" ")[0]}</button>`).join("")}</div>
+  <h2 style="margin-top:14px">🏆 Ranking</h2><div class="grid" style="margin:6px 0">${LV.map((l,i)=>`<button class="btn ${i==rkI?"sel":"alt"}" data-k="${i}">${l.ic} ${l.nome.split(" ")[0]}</button>`).join("")}</div>
   <p>${pos>=0?`Sua posição: <b>${pos+1}º</b> de ${L.length}`:"Você ainda não está neste ranking. Faça o treino para entrar."}</p><table><tr><th>#</th><th>Operador</th><th>Melhor nota</th><th>Tempo</th></tr>${L.map((r,i)=>[i+1,r]).filter(([i,r])=>i<=5||me(r)).map(([i,r])=>`<tr${me(r)?' class="hl"':""}><td>${i}º</td><td>${r.nome}</td><td>${r.melhor}</td><td>${fmt(r.tempo_s)}</td></tr>`).join("")}</table>`;
   el.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{rkI=+b.dataset.k;hrView(h,rk)})}
+let gF=-1,gS="pos",gD=1;
+async function gestorView(){A.innerHTML=`<div class="card"><h2>Painel do gestor</h2><p>Olá, ${OP.nome}.</p><button class="btn alt" id="gs">⬅ Sair</button></div><div class="card" id="gp">Carregando resultados...</div>`;
+  $("#gs").onclick=start;
+  try{gPanel(await buscarPainel())}catch(e){const x=$("#gp");if(x)x.textContent="Não foi possível carregar os resultados ("+(e&&e.message?e.message:"sem conexão com o servidor")+")."}}
+function csvDl(f,K){const t="\ufeff"+K.join(",")+"\n"+f.map(r=>K.map(k=>'"'+String(r[k]??"").replace(/"/g,'""')+'"').join(",")).join("\n");
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/csv"}));a.download="ranking.csv";a.click()}
+function gAgg(d){const m={};
+  d.forEach(r=>{const o=m[r.maquina+"|"+r.matricula]=m[r.maquina+"|"+r.matricula]||{maquina:r.maquina,matricula:r.matricula,nome:r.nome,s:0,nota:-1,tempo:0,prec:0,u:""};
+    o.s++;if(r.nota>o.nota||(r.nota==o.nota&&r.tempo_s<o.tempo)){o.nota=r.nota;o.tempo=r.tempo_s;o.prec=r.taxa_acertos}if(r.data>o.u)o.u=r.data});
+  const L=Object.values(m);LV.forEach(l=>L.filter(o=>o.maquina==l.nome).sort((a,b)=>b.nota-a.nota||a.tempo-b.tempo).forEach((o,i)=>o.pos=i+1));return L}
+function gPanel(d){const el=$("#gp");if(!el)return;const L=gAgg(d);
+  const O=[["pos","Posição no ranking"],["nota","Nota"],["prec","Precisão"],["tempo","Tempo"],["nome","Operador"],["sess","Sessões"],["ult","Último treino"]];
+  el.innerHTML=(BANCO?"":`<p class="ticket">Modo teste: este painel mostra só os resultados guardados neste computador. Para ver os resultados de todos os funcionários, ative o banco de dados.</p>`)+`<div class="grid" style="margin:0 0 8px">${[["Todas",-1],...LV.map((l,i)=>[l.ic+" "+l.nome.split(" ")[0],i])].map(([t,i])=>`<button class="btn ${i==gF?"sel":"alt"}" data-g="${i}">${t}</button>`).join("")}</div>
+  <div class="grid"><label>Operador<input id="gq" placeholder="Nome ou matrícula" autocomplete="off"></label><label>Nota mínima<input id="gn" type="number" min="0" max="100" placeholder="0"></label><label>Tempo máximo (min)<input id="gt" type="number" min="0" placeholder="sem limite"></label></div>
+  <div class="grid"><label>Ordenar por<select id="gso">${O.map(([k,t])=>`<option value="${k}"${k==gS?" selected":""}>${t}</option>`).join("")}</select></label><button class="btn alt" id="gor"></button><button class="btn alt" id="gc">⬇ CSV</button></div>
+  <p id="gsum"></p><div id="gl"></div>`;
+  let f=[];const Kc=["pos","nome","matricula","maquina","nota","prec","tempo","s","u"];
+  const gRender=()=>{const q=$("#gq").value.trim().toLowerCase(),mn=$("#gn").value===""?0:+$("#gn").value,mt=$("#gt").value===""?1e9:+$("#gt").value*60;
+    f=L.filter(o=>(gF<0||o.maquina==LV[gF].nome)&&(!q||String(o.nome).toLowerCase().includes(q)||String(o.matricula).toLowerCase().includes(q))&&o.nota>=mn&&o.tempo<=mt);
+    const K={pos:o=>LV.findIndex(l=>l.nome==o.maquina)*1000+o.pos,nota:o=>o.nota,prec:o=>o.prec,tempo:o=>o.tempo,nome:o=>String(o.nome).toLowerCase(),sess:o=>o.s,ult:o=>o.u},k=K[gS];
+    f.sort((a,b)=>(k(a)>k(b)?1:k(a)<k(b)?-1:0)*gD);
+    $("#gor").textContent=gD==1?"⬆ Crescente":"⬇ Decrescente";
+    $("#gsum").innerHTML=`Mostrando <b>${f.length}</b> de ${L.length} no ranking`;
+    $("#gl").innerHTML=f.length?`<table><tr><th>#</th><th>Operador</th><th>Matrícula</th><th>Máquina</th><th>Nota</th><th>Precisão</th><th>Tempo</th><th>Sessões</th><th>Último</th></tr>${f.map(o=>`<tr><td>${o.pos}º</td><td>${o.nome}</td><td>${o.matricula}</td><td>${o.maquina.split(" ")[0]}</td><td>${o.nota}</td><td>${Math.round(o.prec)}%</td><td>${fmt(o.tempo)}</td><td>${o.s}</td><td>${o.u.slice(8,10)}/${o.u.slice(5,7)}</td></tr>`).join("")}</table>`:(L.length?"<p>Nenhum resultado para esses filtros.</p>":"<p>Ainda não há nenhum treino registrado.</p>")};
+  ["gq","gn","gt"].forEach(i=>{$("#"+i).oninput=gRender});
+  $("#gso").onchange=()=>{gS=$("#gso").value;gRender()};
+  $("#gor").onclick=()=>{gD=-gD;gRender()};
+  $("#gc").onclick=()=>csvDl(f,Kc);
+  el.querySelectorAll("[data-g]").forEach(b=>b.onclick=()=>{gF=+b.dataset.g;el.querySelectorAll("[data-g]").forEach(x=>x.className="btn "+(+x.dataset.g==gF?"sel":"alt"));gRender()});
+  gRender()}
 function play(i){S={nome:OP.nome,mat:OP.mat,lv:i,t0:Date.now(),tries:0,wrong:0,sq:0,sqOk:0,er:Array(LV[i].st.length-1).fill(0),cur:0,sg:Array(LV[i].st.length-1).fill(0),dn:Array(LV[i].st.length).fill(0),D:LV[i].mk()};game()}
 
 function game(){
@@ -274,7 +308,7 @@ function stage(){
   let h=`<h2>${g.h}</h2><p>${g.p}</p>`;
   if(g.t=="adj"){
     g.r.forEach(r=>{if(r.cur==null)r.cur=r.v});
-    el.innerHTML=h+`<svg id="mq" viewBox="0 0 520 300" width="100%" style="touch-action:none;display:block;background:#FDF0D5;border:4px solid var(--ink);border-radius:16px"></svg><div id="ar" class="hmi"></div><button class="btn" id="ok">✔ Confirmar ajuste</button>`;
+    el.innerHTML=h+`<svg id="mq" viewBox="0 0 520 300" width="100%" style="touch-action:none;display:block;background:#e9eff3;border:4px solid var(--ink);border-radius:16px"></svg><div id="ar" class="hmi"></div><button class="btn" id="ok">✔ Confirmar ajuste</button>`;
     const sv=$("#mq");let ac=null;
     const pt=e=>{const b=sv.getBoundingClientRect();return[(e.clientX-b.left)/b.width*520,(e.clientY-b.top)/b.height*300]};
     const rd=()=>{sv.innerHTML=g.draw(g.r,ac!=null?ac:g.foc);
@@ -298,7 +332,7 @@ function stage(){
   g.sel=g.sel||{};g.shown=g.shown||{};g.nx=g.nx||0;
   const cnt=()=>g.t=="multi"?`<p>Selecione <b>${g.it.filter(x=>x[2]).length}</b> itens. Selecionados: <b>${g.it.filter((x,i)=>g.sel[i]).length}</b>/${g.it.filter(x=>x[2]).length}</p>`:g.t=="one"?`<p>Escolha <b>1</b> de ${g.it.length} opções.</p>`:`<p>Ordene os <b>${g.it.length}</b> passos. Feitos: <b>${g.nx}</b>/${g.it.length}</p>`;
   const draw=()=>{
-    el.innerHTML=h+cnt()+`<div class="grid">`+(g.t=="seq"?g.sh:g.it.map((x,i)=>i)).map(i=>{const x=g.it[i];
+    el.innerHTML=h+cnt()+`<div class="grid">`+g.sh.map(i=>{const x=g.it[i];
       const dn=g.t=="seq"&&x[2]<g.nx;
       return `<div class="cell"><button class="it ${g.sel[i]?"sel":""} ${dn?"done":""}" data-i="${i}"><i>${x[0]}</i>${x[1]}${dn?`<br><span class="n">${x[2]+1}</span>`:""}</button>${x[3]?`<button class="dtb" data-i="${i}">🔍 ${g.shown[i]?"Ocultar":"Ver detalhe"}</button>`:""}${x[3]&&g.shown[i]?`<div class="dtx">${x[3]}</div>`:""}</div>`}).join("")+`</div>`+(g.t=="multi"?`<button class="btn" id="ok">✔ Confirmar</button>`:"");
     el.querySelectorAll(".it").forEach(b=>b.onclick=()=>click(+b.dataset.i));
@@ -321,9 +355,9 @@ function cut(el){const f=LV[S.lv].fin;
 }
 
 async function finish(){
-  const s=S,t=Math.round((Date.now()-s.t0)/1000),taxa=s.tries?(s.tries-s.wrong)/s.tries:1,ad=s.sq?s.sqOk/s.sq:1,tp=Math.min(1,600/Math.max(t,1));
+  const s=S,t=Math.round((Date.now()-s.t0)/1000),taxa=s.tries?(s.tries-s.wrong)/s.tries:1,ad=s.sq?s.sqOk/s.sq:1,tp=t<=900?1:Math.max(.5,900/t);
   const ek=k=>{const i=LV[s.lv].keys.indexOf(k);return i<0?0:s.er[i]},cl=[];s.D.forEach((sx,c)=>sx.forEach(g=>cl.push({e:LV[s.lv].st[c][1],i:g.h.replace(/^\d+\.\s*/,""),x:g.e||0})));
-  const pen=2*s.wrong+2*s.er[0],nota=Math.max(0,Math.round((taxa*.6+ad*.2+tp*.2)*100)-pen),ap=nota>=70?1:0;
+  const pen=s.wrong+s.er[0],nota=Math.max(0,Math.round((taxa*.65+ad*.25+tp*.1)*100)-pen),ap=nota>=70?1:0;
   const r={id:Date.now(),data:new Date().toISOString(),nome:s.nome,matricula:s.mat,maquina:LV[s.lv].nome,nota,taxa_acertos:+(taxa*100).toFixed(1),aderencia_sequencia:+(ad*100).toFixed(1),tempo_s:t,erros_seguranca:ek("seg"),erros_maquina:ek("maq"),erros_codigo:ek("cod"),erros_ajuste:ek("aj"),erros_programa:ek("sw"),aprovado:ap,checklist:JSON.stringify(cl)};
   r.enviado=(await enviarSessao(r))?1:0;const h=load();h.push(r);try{localStorage.setItem(KEY,JSON.stringify(h))}catch(e){toast("Não foi possível salvar neste computador. Avise o líder.",0)}
   S.last=r;
